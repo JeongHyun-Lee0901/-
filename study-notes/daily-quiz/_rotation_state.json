@@ -11,7 +11,9 @@
     "패키징 (Packaging)",
     "기초 소자 개념 (Basic Device Concepts)"
   ],
-  "last_index": 0,
-  "last_date": "2026-08-14",
-  "last_topic": "증착 (Deposition)"
+  "last_index": 2,
+  "last_date": "2026-12-02",
+  "last_topic": "노광 (Photolithography)",
+  "last_subtopic": "포토레지스트와 노광 공정 흐름",
+  "note": "각 실행이 오래된 브랜치에서 시작해 이 파일이 갱신되지 않을 수 있음. 반드시 모든 원격 브랜치 중 가장 최근 커밋의 상태 파일을 기준으로 다음 주제를 정할 것. (11-29 기초소자→11-30 식각→12-01 식각 중복→12-02 노광)"
 }
