@@ -11,7 +11,8 @@
     "패키징 (Packaging)",
     "기초 소자 개념 (Basic Device Concepts)"
   ],
-  "last_index": 0,
-  "last_date": "2026-08-14",
-  "last_topic": "증착 (Deposition)"
+  "last_index": 3,
+  "last_date": "2026-12-05",
+  "last_topic": "세정 (Cleaning)",
+  "note": "매 실행이 기본 커밋에서 새 브랜치로 시작되어 상태가 초기화되는 문제가 있음. 실제 직전 이력: 12-02 노광, 12-03 식각, 12-04 식각, 12-05 세정."
 }
