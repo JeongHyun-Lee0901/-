@@ -11,7 +11,9 @@
     "패키징 (Packaging)",
     "기초 소자 개념 (Basic Device Concepts)"
   ],
-  "last_index": 0,
-  "last_date": "2026-08-14",
-  "last_topic": "증착 (Deposition)"
+  "last_index": 4,
+  "last_date": "2026-12-07",
+  "last_topic": "이온주입 (Ion Implantation)",
+  "last_subtopic": "이온주입기 구조와 장비 3종",
+  "note": "각 실행이 별도 브랜치에 push되고 기본 브랜치에 병합되지 않아 이 파일이 갱신되지 않음. 실행 시 origin/claude/* 브랜치 전체의 상태를 확인해 가장 오래 다루지 않은 주제를 고를 것."
 }
